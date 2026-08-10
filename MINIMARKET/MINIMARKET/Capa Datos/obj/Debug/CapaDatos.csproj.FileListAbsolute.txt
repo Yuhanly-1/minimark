@@ -1,0 +1,42 @@
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Minimarkk.mdf
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Minimarkk_log.ldf
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Capa Datos.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Capa Datos.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Capa Entidad.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Capa Entidad.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\obj\Debug\Capa Datos.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\obj\Debug\Capa Datos.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Capa Datos.dll.config
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\BouncyCastle.Cryptography.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ClosedXML.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ClosedXML.Parser.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\DocumentFormat.OpenXml.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ExcelNumberFormat.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\itextsharp.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\RBush.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\SixLabors.Fonts.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Buffers.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Memory.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Numerics.Vectors.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Capa Entidad.dll.config
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\BouncyCastle.Cryptography.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ClosedXML.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ClosedXML.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ClosedXML.Parser.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\DocumentFormat.OpenXml.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\ExcelNumberFormat.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\itextsharp.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\RBush.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\SixLabors.Fonts.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Buffers.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Memory.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Numerics.Vectors.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Datos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml

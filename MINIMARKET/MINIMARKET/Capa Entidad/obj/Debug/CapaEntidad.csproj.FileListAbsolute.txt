@@ -1,0 +1,37 @@
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\Capa Entidad.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\Capa Entidad.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\obj\Debug\Capa Entidad.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\obj\Debug\Capa Entidad.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\Capa Entidad.dll.config
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\BouncyCastle.Cryptography.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ClosedXML.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ClosedXML.Parser.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\DocumentFormat.OpenXml.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ExcelNumberFormat.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\itextsharp.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\RBush.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\SixLabors.Fonts.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Buffers.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Memory.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Numerics.Vectors.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\BouncyCastle.Cryptography.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ClosedXML.pdb
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ClosedXML.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ClosedXML.Parser.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\DocumentFormat.OpenXml.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\ExcelNumberFormat.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\itextsharp.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\RBush.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\SixLabors.Fonts.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Buffers.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Memory.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Numerics.Vectors.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\programacion 2\MINIMARKET\MINIMARKET\Capa Entidad\obj\Debug\CapaEnti.526B9C87.Up2Date

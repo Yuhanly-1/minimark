@@ -1,0 +1,395 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|c:\\programacion 2\\minimarket\\minimarket\\minimarket\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|c:\\programacion 2\\minimarket\\minimarket\\minimarket\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\minicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\minicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\cargo.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\cargo.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsempresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsempresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fmantproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fmantproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconscargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconscargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconscategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconscategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsdepartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsdepartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fmantcargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fmantcargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fmantcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fmantcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsempresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsempresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconsdepartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconsdepartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconscategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconscategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|C:\\programacion 2\\MINIMARKET\\MINIMARKET\\minimarket\\fconscargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2783A09E-E783-4B01-AAD8-181B4A49855F}|MINIMARKET\\MINIMARKET.csproj|solutionrelative:minimarket\\fconscargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "menu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\menu.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\menu.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\menu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\menu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T23:49:28.953Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MInicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\MInicio.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\MInicio.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\MInicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\MInicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T00:12:15.475Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FMantProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FMantProducto.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FMantProducto.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FMantProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FMantProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T23:33:26.688Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "menu.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\menu.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\menu.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\menu.cs",
+              "RelativeToolTip": "MINIMARKET\\menu.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAnwPgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T20:57:07.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cargo.rpt",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\cargo.rpt",
+              "RelativeDocumentMoniker": "MINIMARKET\\cargo.rpt",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\cargo.rpt",
+              "RelativeToolTip": "MINIMARKET\\cargo.rpt",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000716|",
+              "WhenOpened": "2026-08-08T15:27:49.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FConsEmpleado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpleado.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsEmpleado.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpleado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsEmpleado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:03:05.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FConsProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsProducto.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsProducto.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:03:45.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FConsUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsUsuario.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsUsuario.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:04:03.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FConsVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsVenta.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsVenta.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:04:16.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FConsEmpresa.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpresa.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsEmpresa.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpresa.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsEmpresa.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:03:29.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FConsCargo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCargo.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsCargo.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCargo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsCargo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:53.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FConsCategoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCategoria.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsCategoria.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCategoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsCategoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:04:43.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FConsDepartamento.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsDepartamento.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsDepartamento.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsDepartamento.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FConsDepartamento.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:02:52.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FMantCargo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FMantCargo.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FMantCargo.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FMantCargo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FMantCargo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:14:45.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FMantCategoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FMantCategoria.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FMantCategoria.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FMantCategoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MINIMARKET\\FMantCategoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:14:47.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FConsVenta.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsVenta.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsVenta.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsVenta.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsVenta.cs",
+              "ViewState": "AgIAAGoBAAAAAAAAAAAuwJQBAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:44.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FConsUsuario.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsUsuario.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsUsuario.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsUsuario.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsUsuario.cs",
+              "ViewState": "AgIAAJYBAAAAAAAAAAAuwKUBAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:35.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FConsProducto.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsProducto.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsProducto.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsProducto.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsProducto.cs",
+              "ViewState": "AgIAAI8BAAAAAAAAAAAuwJgBAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:25.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FConsEmpresa.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpresa.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsEmpresa.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpresa.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsEmpresa.cs",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAuwH4BAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:18.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FConsEmpleado.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpleado.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsEmpleado.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsEmpleado.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsEmpleado.cs",
+              "ViewState": "AgIAAIYBAAAAAAAAAAAuwJ4BAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:09.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FConsDepartamento.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsDepartamento.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsDepartamento.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsDepartamento.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsDepartamento.cs",
+              "ViewState": "AgIAAGsBAAAAAAAAAAAuwH0BAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:01.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FConsCategoria.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCategoria.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsCategoria.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCategoria.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsCategoria.cs",
+              "ViewState": "AgIAAJMBAAAAAAAAAAAuwKUBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:04:45.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FConsCargo.cs",
+              "DocumentMoniker": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCargo.cs",
+              "RelativeDocumentMoniker": "MINIMARKET\\FConsCargo.cs",
+              "ToolTip": "C:\\programacion 2\\MINIMARKET\\MINIMARKET\\MINIMARKET\\FConsCargo.cs",
+              "RelativeToolTip": "MINIMARKET\\FConsCargo.cs",
+              "ViewState": "AgIAAIkBAAAAAAAAAAAuwJsBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:05:56.747Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
